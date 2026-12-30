@@ -72,7 +72,7 @@ CREATE TABLE reservations (
     utilisateur_id INT UNSIGNED NOT NULL,
     livre_id INT UNSIGNED NOT NULL,
     date_reservation DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
-    statut ENUM('en_attente', 'validee', 'refusee', 'annulee')
+     statut ENUM('en_attente', 'validee', 'refusee', 'annulee')
       NOT NULL DEFAULT 'en_attente',
     CONSTRAINT fk_reservations_utilisateurs
       FOREIGN KEY (utilisateur_id) REFERENCES utilisateurs(id)
