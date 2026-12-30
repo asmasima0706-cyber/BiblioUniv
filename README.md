@@ -59,4 +59,4 @@ The database structure and sample data are provided in `database.sql`.
 [YouTube demo link]
 
 ## Repository
-GitHub: [Repository URL]
+GitHub: BiblioUniv – GitHub Repository
